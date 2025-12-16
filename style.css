@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.ortacha{
+    width: 390px;
+    height: 100px;
+    background-color: rgb(219, 103, 103);
+    border: none;
+}
+.contener{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 8px;
+}
+.big{
+    width: 583px;
+    height: 530px;
+    background-color: rgb(49, 65, 49);
+    border: none;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.katta{
+    width: 583px;
+    height: 530px;
+}
+.kotta{
+    width: 597px;
+    height: 125px;
+    background-color: rgb(114, 171, 9);
+    margin-top: 10px;
+}
+.box{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+.box2{
+    width: 100px;
+    height: 100px;
+    background-color: gold;
+
+}
